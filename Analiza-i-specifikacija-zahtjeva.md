@@ -3,10 +3,12 @@ Softver za praćenje narudžbi u studentskom restoranu<br>
 Kolegij: Programsko inženjerstvo<br>
 Akademska godina: 2023/2024<br>
 Autor: Andrija Novaković<br>
+Datum: 23.03.2024.<br>
 
 # 1. Uvod
 
 ## 1.1. Svrha
+Ovaj dokument ima za cilj jasno definirati potrebe i zahtjeve korisnika za izradu programskog rješenja te opisati funkcionalnosti i karakteristike novog informacijskog sustava koji će podržati rad Studentskog centra Varaždin (SCVZ).  Ciljane skupine kojima je ovaj dokument namijenjen su svi dionici uključeni u razvoj, implementaciju i korištenje ovog sustava, uključujući voditelje menze, zaposlenike, kao i samu studentsku populaciju. Specifikacija zahtjeva precizno definiranja zahtjeva korisnika, uključujući funkcionalne i nefunkcionalne zahtjeve, kako bi se osiguralo da novi sustav odgovara potrebama korisnika. Sustav detaljno opisuje sve mogućnosti koje sustav treba pružiti, uključujući mogućnosti recenziranja obroka, praćenja narudžbi, evidencije uobičajenih narudžbi i generiranja izvještaja.
 
 ## 1.2. Opseg
 
