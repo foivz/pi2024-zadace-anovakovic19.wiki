@@ -48,6 +48,20 @@ Available: http://ieeexplore.ieee.org/servlet/opac?punumber=5841
 * Skice izrađene u alatu Wireframe.cc - https://wireframe.cc
 
 ## 1.5. Struktura dokumenta
+U **prvom poglavlju** dokumenta objasnili smo sve problemske domene projekta i definirali potrebne korisničke zahtjeve
+prema željenom softveru. 
+
+
+U **drugom poglavlju** detaljnije ćemo se baviti perspektivom proizvoda i funkcijom proizvoda s korisnicima i drugim sustavima potrebnima
+za izradu ovoga programskog rješenja. Bavit ćemo se opširnijim opisom karakteristike krajnjih korisnika i funkcije koje će naš
+program izvršavati. Mora će biti i opisana ograničenja na koja se mora paziti prilikom same izrade softvera.
+
+U **Trećem poglavlju** ćemo detaljno definira sve funkcionalne zahtjeve za FOI SF potrebne nekim dizajnerima i programerima kojima trebamo navesti što 
+uzeti u obzir pri rješavanju problema. U tome poglavlju mogu se naći smjernice za početak osmišljavanja samoga programa. Poglavlje sadrži potrebne zahtjeve, detaljna objašnjenja zahtjeva, obrazloženja, prioritet, načine provjere i izvore.
+
+U **četvrtom poglavlju** specificiramo nefunkcionalne zahtjeve za FOI SF koje bi programeri i dizajneri trebali morali uzimati u obzir prilikom odabira pristupa rješavanja problema i dizajniranja ,a ključne su za ispravan, kvalitetan i siguran rad softvera
+
+U **petom poglavlju** vizualno skiciramo, dizajn FOI SF-a u trenutku kada ga neki korisnik upotrebljava. Ovim poglavljem ističemo samo vizualizaciju aplikacije, ne i njezin krajnji dizajn.
 
 # 2. OPĆENITI OPIS
 
