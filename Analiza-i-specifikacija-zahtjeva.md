@@ -79,8 +79,11 @@ Očekivane funkcionalnosti FOI SF-a koje budući korisnici zahtijevaju su:
 * Poboljšanje kvalitete usluge i zadovoljstva obrocima u studentskom restoranu
 
 ## 2.3 Karakteristike korisnika
+Korisnici FOI SF-a obuhvaćaju širok spektar studenata koji koriste usluge Studentskog centra Varaždin. Glavni korisnici su studenti koji redovito posjećuju studentski restoran i žele unaprijediti svoje iskustvo konzumiranja obroka. Ovi korisnici su većinom digitalno pismeni, navikli su na korištenje pametnih telefona i aplikacija te očekuju intuitivno sučelje koje će im omogućiti brzo i jednostavno naručivanje hrane. Aktivno sudjeluju u recenziranju obroka jer su motivirani poboljšati kvalitetu usluge. Također, očekuju brzu i efikasnu uslugu koja će im olakšati proces naručivanja hrane i smanjiti vrijeme čekanja u redu. Osim studenata, zaposlenici menze također su korisnici ovog sustava te ga koriste za evidenciju narudžbi i generiranje izvještaja.
 
 ## 2.4. Ograničenja
+Ograničenja FOI SF-a obuhvaćaju aspekte koji određuju granice i parametre njegove funkcionalnosti i upotrebe. Primarno ograničenje odnosi se na zaštitu privatnosti korisnika i osiguravanje sigurnosti njihovih podataka unutar sustava. Također, postoji ograničenje u vremenskom okviru unutar kojeg korisnici mogu recenzirati obroke i iskoristiti kupon bodove. Zaposlenici menze imaju ograničen pristup funkcijama sustava, a također je važno osigurati skalabilnost sustava kako bi mogao podržati rastući broj korisnika. Integritet s Informacijskim sustavom studentskih prava mora biti osiguran u skladu s relevantnim zakonima i propisima. Održavanje i podrška sustava su također bitni aspekti ograničenja kako bi se osigurala stabilnost i pouzdanost u kontinuiranom radu sustava.
+
 
 ## 2.5 Pretpostavke i ovisnosti
 Pošto je FOI SF jednokratna investicija, nisu predviđeni nikakvi dodatni zahtjevi na ovaj sustav budući da se ne bi trebalo niša moći promijeniti osim ako se uvede neki novi zakon o privatnosti podataka studenata.
