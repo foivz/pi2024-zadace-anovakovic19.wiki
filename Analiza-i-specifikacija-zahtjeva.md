@@ -66,16 +66,24 @@ U **petom poglavlju** vizualno skiciramo, dizajn FOI SF-a u trenutku kada ga nek
 # 2. OPĆENITI OPIS
 
 ## 2.1. Perspektiva prozvoda
-FOI SF je softversko rješenje koje je namijenjeno SCVZ-u kako bi unaprijedio iskustvo studenata vezano uz obroke u studentskom restoranu. Glavna svrha FOI SF-a je omogućiti studentima recenziranje obroka, praćenje statusa narudžbi te olakšati proces narudžbe hrane. Aplikacija je zamišljena kao pristupačan program koji se
+FOI SF je softversko rješenje koje je namijenjeno SCVZ-u kako bi unaprijedio iskustvo studenata vezano uz obroke u studentskom restoranu. Glavna svrha FOI SF-a je omogućiti studentima recenziranje obroka, praćenje statusa narudžbi te olakšati proces narudžbe hrane. FOI SF integrira se s informacijskim sustavom studentskih prava kako bi provjerio valjanost studentskih prava prilikom prijave studenata u aplikaciju. Aplikacija je zamišljena kao pristupačan program koji se
 može izvoditi na korisničkom računalu ili na mobilnim uređajima s Android i iOS sustavom.
 
 ## 2.2 Funkcija proizvoda
+Očekivane funkcionalnosti FOI SF-a koje budući korisnici zahtijevaju su:
+
+* Prijava korisnika u sustav
+* Studenti imaju uvid u narudžbe
+* Zaposlenici imaju uvid o brzini pripreme hrane 
+* Smanjenje vremena čekanja
+* Poboljšanje kvalitete usluge i zadovoljstva obrocima u studentskom restoranu
 
 ## 2.3 Karakteristike korisnika
 
 ## 2.4. Ograničenja
 
 ## 2.5 Pretpostavke i ovisnosti
+Pošto je FOI SF jednokratna investicija, nisu predviđeni nikakvi dodatni zahtjevi na ovaj sustav budući da se ne bi trebalo niša moći promijeniti osim ako se uvede neki novi zakon o privatnosti podataka studenata.
 
 ## 2.6 Ostalo
 Nema potrebe za navođenjem dodatnih informacija.
