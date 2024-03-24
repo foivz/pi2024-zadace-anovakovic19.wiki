@@ -194,7 +194,7 @@ Zahtjevi s najnižim prioritetom:
 **NFZ-2** -Sustav će omogućiti privođenje jedinstvenih podataka potrebnih za prijavu za djelatnike i studente
 
 ## 4.3 Performanse softvera
-**NFZ-3** - Sustav će biti dostupan cijelo vrijeme(24 sata na dan)
+**NFZ-3** - Sustav će biti dostupan cijelo vrijeme(24 sata na dan)<br>
 **NFZ-4** - Sustav će moći koristiti preko 100 korisnika istovremeno 
 
 ## 4.4 Izvođenje softvera i okruženje
