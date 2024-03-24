@@ -214,11 +214,19 @@ Nema potrebe za definiranjem dodatnih nefunkcionalnih zahtjeva.
 ## 5.2 Skica zaslona nakon prijave studenta u sustav
 ![4](https://github.com/foivz/pi2024-zadace-anovakovic19/assets/126497525/67d7d04f-7bd8-4872-9c45-ab8e966716f8)
 
-
 ## 5.2 Skica zaslona nakon prijave djelatnika u sustav
+![5](https://github.com/foivz/pi2024-zadace-anovakovic19/assets/126497525/3dac093a-8341-477f-a73c-8ae8dc7ed088)
 
 ## 5.3 Skica zaslona ocjene okusa
+![6](https://github.com/foivz/pi2024-zadace-anovakovic19/assets/126497525/30d31445-548d-46c2-9fa7-a703827d5c70)
 
 ## 5.4 Skica zaslona ocjene količine hrane
+![7](https://github.com/foivz/pi2024-zadace-anovakovic19/assets/126497525/4410c2a0-60a0-46a2-972e-5c8548300f1a)
 
-## 5.4 Skica zaslona komentara studenata
+## 5.5 Skica zaslona komentara studenata
+![8](https://github.com/foivz/pi2024-zadace-anovakovic19/assets/126497525/8f62dcf8-d4ac-49ae-b136-4da6d98b3e39)
+
+## 5.6 Skica zaslona stanja narudžbe
+![9](https://github.com/foivz/pi2024-zadace-anovakovic19/assets/126497525/e4e9f58d-c011-4b90-a714-fa9a2ed60189)
+
+
