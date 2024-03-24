@@ -175,7 +175,7 @@ Zahtjevi s najnižim prioritetom:
 # 4. NEFUNCIONALNI ZAHTJEVI
 
 ## 4.1. Izgled softvera
-**NFZ-1** - Sustav će sadržavati jednostavan korisnički pristup dizajn
+**NFZ-1** - Sustav će sadržavati jednostavan korisnički pristup (user friendly) dizajn
 
 ## 4.2. Upotrebljivost softvera
 **NFZ-2** -Sustav će omogućiti privođenje jedinstvenih podataka potrebnih za prijavu za djelatnike i studente
