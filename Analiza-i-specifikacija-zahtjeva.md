@@ -36,11 +36,17 @@ Studenti će se u aplikaciju moći prijavljivati s pomoću X-ice ili ručno na t
 
 
 ## 1.3. Definicije, akronimi i skraćenice
+SCVZ - Studentski centar Varaždin<br>
+ISSP - Informacijski sustav studentskih prava<br>
+FOI SF - FOI StudentFeed<br>
 
 ## 1.4. Reference
-SCVZ - Studentskog centra Varaždin
-ISSP - Informacijskim sustavom studentskih prava
-FOI SF - FOI StudentFeed
+
+* “830-1998 - IEEE Recommended Practice for Software Requirements Specifications.” IEEE, 1998. [Online].<br>
+Available: http://ieeexplore.ieee.org/servlet/opac?punumber=5841
+*  Dokument opisa problemske domene
+* Skice izrađene u alatu Wireframe.cc - https://wireframe.cc
+
 ## 1.5. Struktura dokumenta
 
 # 2. OPĆENITI OPIS
