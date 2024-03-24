@@ -232,3 +232,6 @@ Nema potrebe za definiranjem dodatnih nefunkcionalnih zahtjeva.
 ## 5.7 Skica zaslona izvještaja o brzini pripreme narudžbe
 ![10](https://github.com/foivz/pi2024-zadace-anovakovic19/assets/126497525/8ada6fc7-ecaf-4233-9cf3-529749f032ae)
 
+## 5.8 Skica zaslona kupona s prikupljenim bodovima
+![13](https://github.com/foivz/pi2024-zadace-anovakovic19/assets/126497525/6c8cea57-af1e-4fd7-a590-9a3953020c12)
+
