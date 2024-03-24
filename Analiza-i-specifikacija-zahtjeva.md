@@ -118,8 +118,7 @@ Izvor | Korisnički zahtjevi, SCVZ-a
 Identifikator | FZ-5
 -|-
 Zahtjev| Sustav će omogućiti prikupljanje bodova
-Obrazloženje | Sustav će studentima omogućiti prikupljanje bodova u obliku kupona za popuste za narudžbe. Studentu bi se trebao smanjiti saldo
-kupona prilikom evidentiranja narudžbe plaćene kuponima te ih time motivirati za upotrebu aplikacije radi digitalizacije i što bolje organizacije te obrade posla. 
+Obrazloženje | Sustav će studentima omogućiti prikupljanje bodova u obliku kupona za popuste za narudžbe. Studentu bi se trebao smanjiti saldo kupona prilikom evidentiranja narudžbe plaćene kuponima te ih time motivirati za upotrebu aplikacije radi digitalizacije i što bolje organizacije te obrade posla. 
 Način provjere | prilikom svake upotrebe aplikacije studenti će dobiti povratnu informaciju na mail o količini stečenih bodova za potrošnju u studentskom restoranu.
 Prioritet [1-5] | 5
 Izvor | Korisnički zahtjevi, SCVZ-a
@@ -148,13 +147,31 @@ Identifikator | FZ-8
 Zahtjev| Sustav će omogućiti ocjenjivanje jela i količine jela.
 Obrazloženje | Prilikom konzumiranje jela studenti će moći ostaviti svoju povratnu poruku u obliku ocjene (od 1 - najgore do 5 - najbolje) kako bi studentski restoran konstantno znao kako napredovati. Važno napomenuti Kako bi se spriječila zlouporaba sustava, jednu narudžbu student može recenzirati samo jednom, nadalje u sustavu mora postojati narudžba vezana uz tog studenta za to jelo kako bi student mogao dati recenziju, te ta narudžba ne smije biti starija od 24 sata.
 Način provjere | studenti će svakom ocjenom dobiti automatski mail zahvale što pomaže studentskom restoranu.
-Prioritet [1-5] | 2 
+Prioritet [1-5] | 3 
 Izvor | Korisnički zahtjevi, SCVZ-a
 
 
-
-
 ## 3.1 Dinamika realizacije zahtjeva
+Pošto ovom sustavu nije predviđena dodatna verzija i nadogradnja, svi zahtjevi će biti potkrijepljeni u inicijalnoj
+verziji programa. Dinamika njihove izrade Odvijat će se po redu prioriteta od najvećeg (1) do najmanjeg (5):
+
+Zahtjevi s najvišim prioritetom:
+
+**FZ-1** - Sustav će omogućiti prijavu korisnika u sustav.<br>
+**FZ-2** - Sustav će omogućiti unos novih korisnika, brisanje starih i uređivanje postojećih.<br>
+**FZ-3** - Sustav će omogućiti praćenje narudžbe.<br>
+
+Zahtjevi sa srednjim prioritetom:
+
+**FZ-6** - Sustav će omogućiti uvid u današnji meni.<br>
+**FZ-7** - Sustav će omogućiti praćenje najpopularnijih jela.<br>
+**FZ-8** - Sustav će omogućiti ocjenjivanje jela i količine jela.<br>
+
+Zahtjevi s najnižim prioritetom:
+
+**FZ-4** - Sustav će omogućiti izradu povratnih komentara.<br>
+**FZ-5** - Sustav će omogućiti prikupljanje bodova.<br>
+
 
 # 4. NEFUNCIONALNI ZAHTJEVI
 
