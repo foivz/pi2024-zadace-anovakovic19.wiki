@@ -13,7 +13,7 @@ Softver za praćenje narudžbi u studentskom restoranu
 Ovaj dokument ima za cilj jasno definirati potrebe i zahtjeve korisnika za izradu programskog rješenja te opisati funkcionalnosti i karakteristike novog informacijskog sustava koji će podržati rad SCVZ-a.  Ciljane skupine kojima je ovaj dokument namijenjen su svi dionici uključeni u razvoj, implementaciju i korištenje ovog sustava, uključujući voditelje menze, zaposlenike, kao i samu studentsku populaciju. Specifikacija zahtjeva precizno definiranja zahtjeva korisnika, uključujući funkcionalne i nefunkcionalne zahtjeve, kako bi se osiguralo da novi sustav odgovara potrebama korisnika. Sustav detaljno opisuje sve mogućnosti koje sustav treba pružiti, uključujući mogućnosti recenziranja obroka, praćenja narudžbi, evidencije uobičajenih narudžbi i generiranja izvještaja. Struktura dokumenta se temelji na tehničkom predlošku definiranja softverskih zahtjeva IEEE 830-1998 Recommended Practice for Software Requirements Specifications.
 
 ## 1.2 Opseg
-Prilikom vođenja bolje uslužne djelatnosti u varaždinskom studentskom restoranu potreba vlasnika/ce je svoje podatke organizirati i omogućiti bolje upravljanje istima. Proces započinje tako što će student naruči neki svoj meni koji mu odgovara, te će imati mogućnost ocjenjivanja tog cijeloga meni-a uz prvu ocjenu namijenjenu za okus samoga jela, a druga ocjena će biti namijenjena količini meni-a, ali za mogućnost davanja svojega mišljenja ta narudžba ne smije biti starija od 24h. Obroci će se ocjenjivati na skali od 1 do 5. Opcionalno će korisnici na kraju moći dati i svoj komentar. Nakon stvaranja recenzije korisnicima se poklanjaju poklon bodovi koje se mogu pretvoriti u kupone. Kuponom će se smanjiti saldo narudžbe studenta. Također novi sustav trebao poboljšati zadovoljstvo korisnika menze, na način da se smanjilo čekanje u menzi. Bilo bi omogućeno naručivanje kroz aplikaciju umjesto naručivanja na blagajni menze, Kako bi se olakšao protok narudžbi, studentski dio aplikacije omogućit će praćenje statusa narudžbe. Aplikacija će omogućiti samo upis narudžbe cijelog menija te neće biti moguće
+Prilikom vođenja bolje uslužne djelatnosti u varaždinskom studentskom restoranu potreba vlasnika/ce je svoje podatke organizirati i omogućiti bolje upravljanje istima. Proces započinje tako što će student naruči neki svoj meni koji mu odgovara, te će imati mogućnost ocjenjivanja tog cijeloga meni-a uz prvu ocjenu namijenjenu za okus samoga jela, a druga ocjena će biti namijenjena količini meni-a, ali za mogućnost davanja svojega mišljenja ta narudžba ne smije biti starija od 24h. Obroci će se ocjenjivati na skali od 1 do 5. Opcionalno će korisnici na kraju moći dati i svoj komentar. Nakon stvaranja recenzije korisnicima se poklanjaju poklon bodovi koje se mogu pretvoriti u kupone. Kuponom će se smanjiti saldo narudžbe studenta. Također novi sustav trebao poboljšati zadovoljstvo korisnika menze, tako da se smanjilo čekanje u menzi. Bilo bi omogućeno naručivanje kroz aplikaciju umjesto naručivanja na blagajni menze, Kako bi se olakšao protok narudžbi, studentski dio aplikacije omogućit će praćenje statusa narudžbe. Aplikacija će omogućiti samo upis narudžbe cijelog menija te neće biti moguće
 naručivati pojedine stavke. narudžba može imati jedan od definiranih statusa, a prilikom promjene
 svakog od njih bit će zabilježeno trenutno vrijeme u svrhu praćenja.
 
@@ -65,7 +65,7 @@ U **petom poglavlju** vizualno skiciramo, dizajn FOI SF-a u trenutku kada ga nek
 
 # 2. OPĆENITI OPIS
 
-## 2.1 Perspektiva prozvoda
+## 2.1 Perspektiva proizvoda
 FOI SF je softversko rješenje koje je namijenjeno SCVZ-u kako bi unaprijedio iskustvo studenata vezano uz obroke u studentskom restoranu. Glavna svrha FOI SF-a je omogućiti studentima recenziranje obroka, praćenje statusa narudžbi te olakšati proces narudžbe hrane. FOI SF integrira se s informacijskim sustavom studentskih prava kako bi provjerio valjanost studentskih prava prilikom prijave studenata u aplikaciju. Aplikacija je zamišljena kao pristupačan program koji se
 može izvoditi na korisničkom računalu ili na mobilnim uređajima s Android i iOS sustavom.
 
@@ -95,7 +95,7 @@ Nema potrebe za navođenjem dodatnih informacija.
 Identifikator | FZ-1
 -|-
 Zahtjev| Sustav će omogućiti prijavu korisnika u sustav
-Obrazloženje |  FOI SF radi s dvije vrste korisnika, jedna vrsta su djelatnici koji imaju uvid u vrijeme potrebno za pripremu narudžbe te pračenje najpopularnijih jela za taj dan/tjedan/mjesec te se prijavljuje pomoću svoje jedinstvene šifre. Druga vrsta su studenti koji se prijavljuju u aplikaciju pomoću x-ice ili JMBAG-a i unaprijed zadane lozinke mogu vidjeti broj stečenih bodova, stanje vlastite narudžbe, pisanja komentara i ocjenjivanja okusa obroka i količine obroka.
+Obrazloženje |  FOI SF radi s dvije vrste korisnika, jedna vrsta su djelatnici koji imaju uvid u vrijeme potrebno za pripremu narudžbe te praćenje najpopularnijih jela za taj dan/tjedan/mjesec te se prijavljuje s pomoću svoje jedinstvene šifre. Druga vrsta su studenti koji se prijavljuju u aplikaciju s pomoću x-ice ili JMBAG-a i unaprijed zadane lozinke mogu vidjeti broj stečenih bodova, stanje vlastite narudžbe, pisanja komentara i ocjenjivanja okusa obroka i količine obroka.
 Način provjere | Upis ispravnih podataka za prijavu će rezultirati uspješnim ulaskom u FOI SF, dok će unos pogrešnih podataka rezultirati greškom.
 Prioritet [1-5] | 1 
 Izvor | Korisnički zahtjevi, SCVZ-a
@@ -149,7 +149,7 @@ Izvor | Korisnički zahtjevi, Voditelj menze
 Identifikator | FZ-7
 -|-
 Zahtjev| Sustav će omogućiti praćenje najpopularnijih jela
-Obrazloženje | Sustav prikuplja podatke o svim narudžbama koji studenti zahtijevaju te se bilježi i vrijeme u kojem periodu dolazi naviše studenata. potrebno je napraviti istraživanje koje će biti reprezentativno kako bi raspoznali koje narudžbe su najpopularnije kod studenata i u kojem vremensko periodu djelatnici studentskog restorana imaju najviše posla.
+Obrazloženje | Sustav prikuplja podatke o svim narudžbama koji studenti zahtijevaju te se bilježi i vrijeme u kojem periodu dolazi naviše studenata. potrebno je napraviti istraživanje koje će biti reprezentativno kako bi raspoznali koje narudžbe su najpopularnije kod studenata i u kojem periodu djelatnici studentskog restorana imaju najviše posla.
 Način provjere |  U sustavu bi trebala biti vidljiva evidencija u kojem periodu ima najviše narudžbi te koje su to narudžbe. Te zadatak voditelja menze je da iščita te podatke i da se u tim periodima bolje opskrbe "glavnim" narudžbama koje studenti kupuju.
 Prioritet [1-5] | 4
 Izvor | Korisnički zahtjevi, Voditelja menze
@@ -185,7 +185,7 @@ Zahtjevi s najnižim prioritetom:
 **FZ-4** - Sustav će omogućiti izradu povratnih komentara.<br>
 **FZ-5** - Sustav će omogućiti prikupljanje bodova.<br>
 
-# 4. NEFUNCIONALNI ZAHTJEVI
+# 4. NEFUNKCIONALNI ZAHTJEVI
 
 ## 4.1 Izgled softvera
 **NFZ-1** - Sustav će sadržavati jednostavan korisnički pristup (user friendly) dizajn
@@ -201,7 +201,7 @@ Zahtjevi s najnižim prioritetom:
 **NFZ-5** - Sustav će omogućiti praćenje zahtjeva na mobilnim uređajima s Android i iOS sustavom ili na računalima
 
 ## 4.5 Sigurnost i privatnost
-**NFZ-6** - Sustav će upotrebljavati podatcima o radnicima i djelatnicima koji su u skladu s SCVZ-om.
+**NFZ-6** - Sustav će upotrebljavati podatcima o radnicima i djelatnicima koji su u skladu sa SCVZ-om.
 
 ## 4.6 Ostalo
 Nema potrebe za definiranjem dodatnih nefunkcionalnih zahtjeva.
