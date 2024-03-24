@@ -79,6 +79,79 @@ U **petom poglavlju** vizualno skiciramo, dizajn FOI SF-a u trenutku kada ga nek
 Nema potrebe za navođenjem dodatnih informacija.
 
 # 3. FUNKCIONALNI ZAHTJEVI
+Identifikator | FZ-1
+-|-
+Zahtjev| Sustav će omogućiti prijavu korisnika u sustav
+Obrazloženje |  FOI SF radi s dvije vrste korisnika, jedna vrsta su djelatnici koji imaju uvid u vrijeme potrebno za pripremu narudžbe te pračenje najpopularnijih jela za taj dan/tjedan/mjesec te se prijavljuje pomoću svoje jedinstvene šifre. Druga vrsta su studenti koji se prijavljuju u aplikaciju pomoću x-ice ili JMBAG-a i unaprijed zadane lozinke mogu vidjeti broj stečenih bodova, stanje vlastite narudžbe, pisanja komentara i ocjenjivanja okusa obroka i količine obroka.
+Način provjere | Upis ispravnih podataka za prijavu će rezultirati uspješnim ulaskom u FOI SF, dok će unos pogrešnih podataka rezultirati greškom.
+Prioritet [1-5] | 1 
+Izvor | Korisnički zahtjevi, SCVZ-a
+
+
+Identifikator | FZ-2
+-|-
+Zahtjev| Sustav će omogućiti unos novih korisnika, brisanje starih i uređivanje postojećih
+Obrazloženje | Sustav vodi SCVZ koji na početku svake nove akademske godine ručno vode uvid o studentima koji više nemaju pravo na iksicu te ih miču iz sustava dok novo upisane studente pridodaju u sustav za vrijeme izrade njihove x-ice. Dok djelatnike koji rade u studentskom restoranu dobivaju tijekom godine njegove podatke te ih evidentiraju u sustav također ručno. Svaka zaporka mora biti jedinstvena, jer predstavlja jedinstvenog korisnika. 
+Način provjere | Nakon unosa potrebnih podataka i generirane novih unosnih vrijednosti taj korisnik bi trebali biti vidljivi u sustavu te bi njihovi podatci morali biti jedinstveni te se podatci ne bi smjeli preklapati. Ako se šifra pogrešno napiše više od 3 puta, sustav se blokira na 30 sekundi na tome računalu.
+Prioritet [1-5] | 1 
+Izvor | Korisnički zahtjevi, SCVZ-a
+
+
+Identifikator | FZ-3
+-|-
+Zahtjev| Sustav će omogućiti praćenje narudžbe
+Obrazloženje | Sustav će studentu nakon njegove odluke koji meni uzima izbacivati uvid o statusu njegove narudžbe koji može imati 4 moguća stanja: <br>1. Narudžba zadana <br>2. U obradi <br>3. Jelo pripremljeno <br>4. Posluženo
+Način provjere | U slučaju 1. faze dobiti ćemo račun o narudžbi čime zaključujemo da je studentski restoran zaprimio narudžbu te se automatski nakon provodi i 2. dio obrada jer će u ciljno svima da nema gužve. 3. dio saznajemo kada je jelo servirano na poslužnom stolu i 4. faza je zadnja faza u kojoj zaprimamo tu narudžbu.
+Prioritet [1-5] | 2 
+Izvor | Korisnički zahtjevi, SCVZ-a
+
+
+Identifikator | FZ-4
+-|-
+Zahtjev| Sustav će omogućiti izradu povratnih komentara
+Obrazloženje | U ovom zahtjevu studenti će ručno upisivati svoje komentare što bi se moglo popraviti ili u jelu ili oko samoga ambijenta. Zaprimljeni komentar FOI SF će automatski proslijediti voditelju studentskog restorana kako bi odmah mogli utjecati na to.
+Način provjere | Svakom povratnom informacijom studenta sam taj student dobije automatski mail zahvale što pridonosi boljem ugledu restorana.
+Prioritet [1-5] | 5 
+Izvor | Korisnički zahtjevi, SCVZ-a
+
+
+Identifikator | FZ-5
+-|-
+Zahtjev| Sustav će omogućiti prikupljanje bodova
+Obrazloženje | Sustav će studentima omogućiti prikupljanje bodova u obliku kupona za popuste za narudžbe. Studentu bi se trebao smanjiti saldo
+kupona prilikom evidentiranja narudžbe plaćene kuponima te ih time motivirati za upotrebu aplikacije radi digitalizacije i što bolje organizacije te obrade posla. 
+Način provjere | prilikom svake upotrebe aplikacije studenti će dobiti povratnu informaciju na mail o količini stečenih bodova za potrošnju u studentskom restoranu.
+Prioritet [1-5] | 5
+Izvor | Korisnički zahtjevi, SCVZ-a
+
+
+Identifikator | FZ-6
+-|-
+Zahtjev| Sustav će omogućiti uvid u današnji meni 
+Obrazloženje | Prilikom registracije u samu aplikaciju bit će mogući odabir uvida u meni toga dana. Sustav bi trebao izbacivati meni svaki dan kako ne bi morali studenti dolaziti skroz do restorana kako bi iščitali meni za taj dan.
+Način provjere | Voditelj menze treba imati raspored i plan po kojemu točno znaju što će koji dan biti na meni-u studentima.
+Prioritet [1-5] | 4 
+Izvor | Korisnički zahtjevi, Voditelj menze 
+
+
+Identifikator | FZ-7
+-|-
+Zahtjev| Sustav će omogućiti praćenje najpopularnijih jela
+Obrazloženje | Sustav prikuplja podatke o svim narudžbama koji studenti zahtijevaju te se bilježi i vrijeme u kojem periodu dolazi naviše studenata. potrebno je napraviti istraživanje koje će biti reprezentativno kako bi raspoznali koje narudžbe su najpopularnije kod studenata i u kojem vremensko periodu djelatnici studentskog restorana imaju najviše posla.
+Način provjere |  U sustavu bi trebala biti vidljiva evidencija u kojem periodu ima najviše narudžbi te koje su to narudžbe. Te zadatak voditelja menze je da iščita te podatke i da se u tim periodima bolje opskrbe "glavnim" narudžbama koje studenti kupuju.
+Prioritet [1-5] | 4
+Izvor | Korisnički zahtjevi, Voditelja menze
+
+
+Identifikator | FZ-8
+-|-
+Zahtjev| Sustav će omogućiti ocjenjivanje jela i količine jela.
+Obrazloženje | Prilikom konzumiranje jela studenti će moći ostaviti svoju povratnu poruku u obliku ocjene (od 1 - najgore do 5 - najbolje) kako bi studentski restoran konstantno znao kako napredovati. Važno napomenuti Kako bi se spriječila zlouporaba sustava, jednu narudžbu student može recenzirati samo jednom, nadalje u sustavu mora postojati narudžba vezana uz tog studenta za to jelo kako bi student mogao dati recenziju, te ta narudžba ne smije biti starija od 24 sata.
+Način provjere | studenti će svakom ocjenom dobiti automatski mail zahvale što pomaže studentskom restoranu.
+Prioritet [1-5] | 2 
+Izvor | Korisnički zahtjevi, SCVZ-a
+
+
 
 
 ## 3.1 Dinamika realizacije zahtjeva
