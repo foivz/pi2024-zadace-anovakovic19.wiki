@@ -207,3 +207,18 @@ Zahtjevi s najnižim prioritetom:
 Nema potrebe za definiranjem dodatnih nefunkcionalnih zahtjeva.
 
 # 5. SKICE ZASLONA
+
+## 5.1 Skice zaslona za prijavu u sustav
+![3](https://github.com/foivz/pi2024-zadace-anovakovic19/assets/126497525/c95771fd-8000-46ca-b185-b7a4ae946655)
+
+## 5.2 Skica zaslona nakon prijave studenta u sustav
+![4](https://github.com/foivz/pi2024-zadace-anovakovic19/assets/126497525/67d7d04f-7bd8-4872-9c45-ab8e966716f8)
+
+
+## 5.2 Skica zaslona nakon prijave djelatnika u sustav
+
+## 5.3 Skica zaslona ocjene okusa
+
+## 5.4 Skica zaslona ocjene količine hrane
+
+## 5.4 Skica zaslona komentara studenata
