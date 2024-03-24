@@ -1,4 +1,4 @@
-Softver za praćenje narudžbi u studentskom restoranu za FOI SNUSR<br>
+Softver za praćenje narudžbi u studentskom restoranu<br>
 
 Kolegij: Programsko inženjerstvo<br>
 Akademska godina: 2023/2024<br>
