@@ -9,10 +9,10 @@ Softver za praćenje narudžbi u studentskom restoranu
 
 # 1. Uvod
 
-## 1.1. Svrha
+## 1.1 Svrha
 Ovaj dokument ima za cilj jasno definirati potrebe i zahtjeve korisnika za izradu programskog rješenja te opisati funkcionalnosti i karakteristike novog informacijskog sustava koji će podržati rad SCVZ-a.  Ciljane skupine kojima je ovaj dokument namijenjen su svi dionici uključeni u razvoj, implementaciju i korištenje ovog sustava, uključujući voditelje menze, zaposlenike, kao i samu studentsku populaciju. Specifikacija zahtjeva precizno definiranja zahtjeva korisnika, uključujući funkcionalne i nefunkcionalne zahtjeve, kako bi se osiguralo da novi sustav odgovara potrebama korisnika. Sustav detaljno opisuje sve mogućnosti koje sustav treba pružiti, uključujući mogućnosti recenziranja obroka, praćenja narudžbi, evidencije uobičajenih narudžbi i generiranja izvještaja. Struktura dokumenta se temelji na tehničkom predlošku definiranja softverskih zahtjeva IEEE 830-1998 Recommended Practice for Software Requirements Specifications.
 
-## 1.2. Opseg
+## 1.2 Opseg
 Prilikom vođenja bolje uslužne djelatnosti u varaždinskom studentskom restoranu potreba vlasnika/ce je svoje podatke organizirati i omogućiti bolje upravljanje istima. Proces započinje tako što će student naruči neki svoj meni koji mu odgovara, te će imati mogućnost ocjenjivanja tog cijeloga meni-a uz prvu ocjenu namijenjenu za okus samoga jela, a druga ocjena će biti namijenjena količini meni-a, ali za mogućnost davanja svojega mišljenja ta narudžba ne smije biti starija od 24h. Obroci će se ocjenjivati na skali od 1 do 5. Opcionalno će korisnici na kraju moći dati i svoj komentar. Nakon stvaranja recenzije korisnicima se poklanjaju poklon bodovi koje se mogu pretvoriti u kupone. Kuponom će se smanjiti saldo narudžbe studenta. Također novi sustav trebao poboljšati zadovoljstvo korisnika menze, na način da se smanjilo čekanje u menzi. Bilo bi omogućeno naručivanje kroz aplikaciju umjesto naručivanja na blagajni menze, Kako bi se olakšao protok narudžbi, studentski dio aplikacije omogućit će praćenje statusa narudžbe. Aplikacija će omogućiti samo upis narudžbe cijelog menija te neće biti moguće
 naručivati pojedine stavke. narudžba može imati jedan od definiranih statusa, a prilikom promjene
 svakog od njih bit će zabilježeno trenutno vrijeme u svrhu praćenja.
@@ -35,19 +35,19 @@ Za svaki dan u tjednu definirat će se tri menija, gdje će svaki od njih morat 
 Studenti će se u aplikaciju moći prijavljivati s pomoću X-ice ili ručno na temelju JMBAG-a i unaprijed zadane lozinke. Valjanost studentskih prava provjerava se u skladu s ISSP-om. Analizom ovih problema i korisničkih potreba, predlažemo izradu novog softversko rješenja nazvanog FOI SF. Bitno je naglasiti da je ovo interni program za praćenje narudžbi u studentskom restoranu kojemu je cilj smanjiti gužve te poboljšati kvalitetu usluge. U njega će se moći prijaviti radnici i studenti, studenti kako bi dali svoj utisak na hranu i poslugu koja uvijek može biti bolja, a radnici kao evidenciju narudžbi.
 
 
-## 1.3. Definicije, akronimi i skraćenice
+## 1.3 Definicije, akronimi i skraćenice
 SCVZ - Studentski centar Varaždin<br>
 ISSP - Informacijski sustav studentskih prava<br>
 FOI SF - FOI StudentFeed<br>
 
-## 1.4. Reference
+## 1.4 Reference
 
 * “830-1998 - IEEE Recommended Practice for Software Requirements Specifications.” IEEE, 1998. [Online].<br>
 Available: http://ieeexplore.ieee.org/servlet/opac?punumber=5841
 *  Dokument opisa problemske domene
 * Skice izrađene u alatu Wireframe.cc - https://wireframe.cc
 
-## 1.5. Struktura dokumenta
+## 1.5 Struktura dokumenta
 U **prvom poglavlju** dokumenta objasnili smo sve problemske domene projekta i definirali potrebne korisničke zahtjeve
 prema željenom softveru. 
 
@@ -65,7 +65,7 @@ U **petom poglavlju** vizualno skiciramo, dizajn FOI SF-a u trenutku kada ga nek
 
 # 2. OPĆENITI OPIS
 
-## 2.1. Perspektiva prozvoda
+## 2.1 Perspektiva prozvoda
 FOI SF je softversko rješenje koje je namijenjeno SCVZ-u kako bi unaprijedio iskustvo studenata vezano uz obroke u studentskom restoranu. Glavna svrha FOI SF-a je omogućiti studentima recenziranje obroka, praćenje statusa narudžbi te olakšati proces narudžbe hrane. FOI SF integrira se s informacijskim sustavom studentskih prava kako bi provjerio valjanost studentskih prava prilikom prijave studenata u aplikaciju. Aplikacija je zamišljena kao pristupačan program koji se
 može izvoditi na korisničkom računalu ili na mobilnim uređajima s Android i iOS sustavom.
 
@@ -81,7 +81,7 @@ Očekivane funkcionalnosti FOI SF-a koje budući korisnici zahtijevaju su:
 ## 2.3 Karakteristike korisnika
 Korisnici FOI SF-a obuhvaćaju širok spektar studenata koji koriste usluge Studentskog centra Varaždin. Glavni korisnici su studenti koji redovito posjećuju studentski restoran i žele unaprijediti svoje iskustvo konzumiranja obroka. Ovi korisnici su većinom digitalno pismeni, navikli su na korištenje pametnih telefona i aplikacija te očekuju intuitivno sučelje koje će im omogućiti brzo i jednostavno naručivanje hrane. Aktivno sudjeluju u recenziranju obroka jer su motivirani poboljšati kvalitetu usluge. Također, očekuju brzu i efikasnu uslugu koja će im olakšati proces naručivanja hrane i smanjiti vrijeme čekanja u redu. Osim studenata, zaposlenici menze također su korisnici ovog sustava te ga koriste za evidenciju narudžbi i generiranje izvještaja.
 
-## 2.4. Ograničenja
+## 2.4 Ograničenja
 Ograničenja FOI SF-a obuhvaćaju aspekte koji određuju granice i parametre njegove funkcionalnosti i upotrebe. Primarno ograničenje odnosi se na zaštitu privatnosti korisnika i osiguravanje sigurnosti njihovih podataka unutar sustava. Također, postoji ograničenje u vremenskom okviru unutar kojeg korisnici mogu recenzirati obroke i iskoristiti kupon bodove. Zaposlenici menze imaju ograničen pristup funkcijama sustava, a također je važno osigurati skalabilnost sustava kako bi mogao podržati rastući broj korisnika. Integritet s Informacijskim sustavom studentskih prava mora biti osiguran u skladu s relevantnim zakonima i propisima. Održavanje i podrška sustava su također bitni aspekti ograničenja kako bi se osigurala stabilnost i pouzdanost u kontinuiranom radu sustava.
 
 
@@ -187,13 +187,13 @@ Zahtjevi s najnižim prioritetom:
 
 # 4. NEFUNCIONALNI ZAHTJEVI
 
-## 4.1. Izgled softvera
+## 4.1 Izgled softvera
 **NFZ-1** - Sustav će sadržavati jednostavan korisnički pristup (user friendly) dizajn
 
-## 4.2. Upotrebljivost softvera
+## 4.2 Upotrebljivost softvera
 **NFZ-2** -Sustav će omogućiti privođenje jedinstvenih podataka potrebnih za prijavu za djelatnike i studente
 
-## 4.3. Performanse softvera
+## 4.3 Performanse softvera
 **NFZ-3** - Sustav će biti dostupan cijelo vrijeme(24 sata na dan)
 **NFZ-4** - Sustav će moći koristiti preko 100 korisnika istovremeno 
 
@@ -203,7 +203,7 @@ Zahtjevi s najnižim prioritetom:
 ## 4.5 Sigurnost i privatnost
 **NFZ-6** - Sustav će upotrebljavati podatcima o radnicima i djelatnicima koji su u skladu s SCVZ-om.
 
-## 4.6. Ostalo
+## 4.6 Ostalo
 Nema potrebe za definiranjem dodatnih nefunkcionalnih zahtjeva.
 
 # 5. SKICE ZASLONA
@@ -229,4 +229,6 @@ Nema potrebe za definiranjem dodatnih nefunkcionalnih zahtjeva.
 ## 5.6 Skica zaslona stanja narudžbe
 ![9](https://github.com/foivz/pi2024-zadace-anovakovic19/assets/126497525/e4e9f58d-c011-4b90-a714-fa9a2ed60189)
 
+## 5.7 Skica zaslona izvještaja o brzini pripreme narudžbe
+![10](https://github.com/foivz/pi2024-zadace-anovakovic19/assets/126497525/8ada6fc7-ecaf-4233-9cf3-529749f032ae)
 
