@@ -172,18 +172,23 @@ Zahtjevi s najnižim prioritetom:
 **FZ-4** - Sustav će omogućiti izradu povratnih komentara.<br>
 **FZ-5** - Sustav će omogućiti prikupljanje bodova.<br>
 
-
 # 4. NEFUNCIONALNI ZAHTJEVI
 
 ## 4.1. Izgled softvera
+**NFZ-1** - Sustav će sadržavati jednostavan korisnički pristup dizajn
 
 ## 4.2. Upotrebljivost softvera
+**NFZ-2** -Sustav će omogućiti privođenje jedinstvenih podataka potrebnih za prijavu za djelatnike i studente
 
 ## 4.3. Performanse softvera
+**NFZ-3** - Sustav će biti dostupan cijelo vrijeme(24 sata na dan)
+**NFZ-4** - Sustav će moći koristiti preko 100 korisnika istovremeno 
 
 ## 4.4 Izvođenje softvera i okruženje
+**NFZ-5** - Sustav će omogućiti praćenje zahtjeva na mobilnim uređajima s Android i iOS sustavom ili na računalima
 
 ## 4.5 Sigurnost i privatnost
+**NFZ-6** - Sustav će upotrebljavati podatcima o radnicima i djelatnicima koji su u skladu s SCVZ-om.
 
 ## 4.6. Ostalo
 Nema potrebe za definiranjem dodatnih nefunkcionalnih zahtjeva.
