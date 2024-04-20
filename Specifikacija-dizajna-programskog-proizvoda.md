@@ -10,6 +10,17 @@ Datum: 23.03.2024.<br>
 
 ## **2.1. Opis slučajeva korištenja**
 
+Dijagram slučajeva korištenja opisuje sve funkcionalne zahtjeve navedene u specifikaciji korisničkih zahtjeva, točnije njih osam koji su obrađeni te su na dijagramu zapisani su u obliku koji je kraći i razumljiviji. Ti funkcionalni zahtjevi su:
+
+* Sustav će omogućiti prijavu korisnika u sustav (FZ-1)
+* Sustav će omogućiti unos novih korisnika, brisanje starih i uređivanje postojećih (FZ-2)
+* Sustav će omogućiti praćenje narudžbe (FZ-3)
+* Sustav će omogućiti izradu povratnih komentara (FZ-4)
+* Sustav će omogućiti prikupljanje bodova (FZ-5)
+* Sustav će omogućiti uvid u današnji meni (FZ-6)
+* Sustav će omogućiti praćenje najpopularnijih jela (FZ-7)
+* Sustav će omogućiti ocjenjivanje jela i količine jela (FZ-8)
+
 
 ## **2.2. Specifikacija slučaja korištenja UC1. (naziv UC1)**
 
