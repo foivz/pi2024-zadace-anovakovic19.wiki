@@ -33,7 +33,7 @@ Datum: 23.03.2024.<br>
 
 
 
-## **2.3. Specifikacija slučaja korištenja UC2. <naziv UC2>**
+## **2.3. Specifikacija slučaja korištenja UC2. (naziv UC2)**
 
 
 
