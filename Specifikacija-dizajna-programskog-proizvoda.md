@@ -106,9 +106,11 @@ Poruke koje aplikacija izbacuje | "Pogrešan unos podataka pokušajte ponovo"
 ### 2.3.3. Dijagram slijeda UC2
 
 ![10](https://github.com/foivz/pi2024-zadace-anovakovic19/assets/126497525/774f3cb6-222c-4ebd-bccb-109804ba4a98)
-
+Korisnik unosi korisničko ime i Zaporku pa pritišće gumb Prijava. Nakon provjere Korisničke Oznake i uloge Dohvačaju se korisniči podatci i povezuje se sa bazom sustava SCVZ. provjerava se unesena postojanje korisnika u sustav, te zatim ispravnost korisničkih podataka. Ukoliko je prijava važeča korisniku se omogućava pristup sustavu i aplikaciji.
 
 ### 2.3.4. Dijagram aktivnosti UC2
+
+![11](https://github.com/foivz/pi2024-zadace-anovakovic19/assets/126497525/6483bd2c-4a2d-43e4-9010-14e7870efc94)
 
 
 ### 2.3.5. Dijagram klasa UC2
