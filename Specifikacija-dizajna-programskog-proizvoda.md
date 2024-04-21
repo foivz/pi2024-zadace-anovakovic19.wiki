@@ -29,6 +29,8 @@ Pomoću funkcionalnih zahtjeva kreirali smo dijagram koji izgleda ovako:
 
 ## **2.2. Specifikacija slučaja korištenja UC1.
 
+### 2.2.1. Detaljna specifikacija UC1
+
 Naziv  | ocjenjivanje jela i količine jela "FOI StudentFeed"
 -|-
 Kratki opis | Prije početka ocjejivanja, Student vrši prijavu u sustav kako bi mogao pristupiti sustavu i koristiti sav njegov potencijal. Te nakon kupnje nekoga jela mogu mu dati ocjenu od 1(najmanje) do 5(najviše).
@@ -41,13 +43,17 @@ Stanje sustava nakon pojave iznimke | Studentu ne dobiva prikaz obroka
 Standardni proces | Sustav prikazuje studentu zadnje konzumirane obroke(1). Student ima mogućnost odabira obrok iz dobivenog popisa koji je sustav ispisao(2). sustav generira formu povratnih informacija za odabrano jelo(3). Ako je student voljan ima mogućnost unosa ocjene za kvalitetu i količinu nekog obroka, te sustav sprema promjene(4). Sustav provjerava ispravnost unosa ocjena(5) Sustav šalje podatke u bazu podataka o ocjenama(6). Baza podataka sprema podatke na za to predviđeno mjesto(7) Sustav na mail šalje student poruku zahvale za ocjenjivanje jela(8)
 Alternativni proces | Sustav javlja korisniku kako ne postoje obroci koji su konzumirani unutar posljenjih 24 sata (1)<br>(2-5) Kao i u standardnom procesu <br>Sustav izbacuje grešku oko ocjenjivanja ukoliko nije dobro upisana (6) <br>(7) i (8) Kao i u standardnom procesu
 
-### 2.2.1. Detaljna specifikacija UC1
-
-
 
 
 ### 2.2.2. Skice ekrana uključenih u UC1
 
+Imamo 3. skice, (skica 1 i 2) koje se sastoje od odabira ocjene za okus i ocjena za količinu hrane. Nakon odabira ocjene postoji mogućnost pisanja komentara na određeni obrok. Slika 1 Prikazuje ocjenjivanje okusa jela kojega je student konzumirao(nije nužno polje, ako student nije u mogućnost davanja povratne informacije ili ocjene postoji tipka nazad u ovakvome obliku "<-"). Slika 2 Prikazuje ocjenjivanje količine jela kojega je student konzumirao(nije nužno polje, ako student nije u mogućnost davanja povratne informacije ili ocjene postoji tipka nazad u ovakvome obliku "<-"). Slika 3 prikazuje pisanje povratne napomene za određeno jelo(nije nužno polje, ako student nije u mogućnost davanja povratne informacije postoji tipka nazad u ovakvome obliku "<-")
+
+![2](https://github.com/foivz/pi2024-zadace-anovakovic19/assets/126497525/050d187c-f093-42e3-a857-5c4ce5cdb7dc)
+
+![3](https://github.com/foivz/pi2024-zadace-anovakovic19/assets/126497525/d623fda1-5886-4884-bac5-0b50f95cea7c)
+
+![4](https://github.com/foivz/pi2024-zadace-anovakovic19/assets/126497525/1e2da9f0-05e4-4dee-b5d6-3fa0d0b78730)
 
 
 ### 2.2.3. Dijagram slijeda UC1
