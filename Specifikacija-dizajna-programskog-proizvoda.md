@@ -39,8 +39,7 @@ Okidač | Korisniku je potreban pristup u sustavu.
 Preduvjet | Student mora biti student kako bi imao pravo na prijavu u sustav
 djelatnik mora biti u radnom odnosu za ulazak u sustav 
 Stanje sustava nakon uspješnog izvršenja | Korisnik aplikacije ima uvid u sva jela koje menza taj dan priprema(kao i vremenske informacije o dostupnosti tih jela) 
-Iznimke | Registracija svakog studenta je jednaka
- Svaki djelatnik ima svoje posebne podatke za prijavu u sustav
+Iznimke | Registracija svakog studenta je jednaka <br>Svaki djelatnik ima svoje posebne podatke za prijavu u sustav
 Stanje sustava nakon pojave iznimke | Sustav javlja grešku te upozorava korisnika za ispravan unos podataka ili obavezno ispunjavanje polja ovisno o situaciji
 Standardni proces | Korisnik unosi potrebne podatke za registraciju(1). Samim unosom podataka korisnik želi pristup sustavu (2). sustav dobiva podatke za registraciju(3). Sustav vrši provjeru unesenih podataka podataka u sustav(4). Nakon obrade podataka sustav obavijesti korisnika o neuspješnoj ili uspješnoj registraciji u sustav(5). Ako je uspješna prijava korisnik vrši prijavu u sustav unosnom korisničkog imena i lozinke(6). Ako je neuspješna prijava korisnik dobiva povratnu poruku o grešci te ga traži ponovan unos podataka(7). Sustav obavještava korisnika o uspješnoj prijavi i omogućuje ulaz u sustav (8)
 Alternativni proces |  (2-5) procesi su nužni, ali mogu se preskočiti ako je student već registrirani korisnik sustava.  (1. i 8. procesi) korisniku omogućuju direktan ulaz u sustav.
