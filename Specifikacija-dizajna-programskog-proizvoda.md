@@ -14,6 +14,7 @@ Dijagram slučajeva korištenja opisuje sve funkcionalne zahtjeve navedene u spe
 
 * Sustav će omogućiti prijavu korisnika u sustav (FZ-1)
 * Sustav će omogućiti unos novih korisnika, brisanje starih i uređivanje postojećih (FZ-2)
+* Naknadno dodano kako bi detaljnije obraznožili utjecajnost uvida u ustav (FZ-2.1)
 * Sustav će omogućiti praćenje narudžbe (FZ-3)
 * Sustav će omogućiti izradu povratnih komentara (FZ-4)
 * Sustav će omogućiti prikupljanje bodova (FZ-5)
