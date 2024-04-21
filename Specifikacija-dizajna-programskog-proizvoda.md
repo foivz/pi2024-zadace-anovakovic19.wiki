@@ -128,4 +128,4 @@ U priloženom se nalazi kompletan dijagram klasa koji sadrži deset klasa.
 ![14](https://github.com/foivz/pi2024-zadace-anovakovic19/assets/126497525/26f490f5-e054-460f-b4a7-e6557ede59c1)
 
 
-U nastavku je prikazan kompletan model podataka  (ERA dijagram) koji se sastoji od 8 klasa. 
+U nastavku je prikazan kompletan model podataka  (ERA dijagram) koji se sastoji od 8 klasa. Izvještaj, Baza podataka SCVZ, Voditelj menze, Baza podataka povratnih informacija, konzumacija jela, korinika, povratnih informacija i podataka.
