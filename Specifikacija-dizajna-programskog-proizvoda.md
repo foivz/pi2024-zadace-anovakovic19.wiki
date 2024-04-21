@@ -121,7 +121,7 @@ Dijagram sadrži pet klasa. Klasa podnositelj ima 2 atributa to su ime i prezime
 ## **2.4. Kompletan dijagram klasa**
 
 ![13](https://github.com/foivz/pi2024-zadace-anovakovic19/assets/126497525/c77573ae-ee5e-4d6b-8c56-e38e380f9aef)
-Dijagram sadrži devet klasa.
+U priloženom se nalazi kompletan dijagram klasa koji sadrži deset klasa. 
 
 ## **2.5. Kompletan model podataka (ERA dijagram)**
 
