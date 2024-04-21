@@ -27,7 +27,7 @@ Pomoću funkcionalnih zahtjeva kreirali smo dijagram koji izgleda ovako:
 ![1](https://github.com/foivz/pi2024-zadace-anovakovic19/assets/126497525/51866283-7b55-4c1c-ac33-9036814af7c6)
 
 
-## **2.2. Specifikacija slučaja korištenja UC1. (naziv UC1)**
+## **2.2. Specifikacija slučaja korištenja UC1.
 
 Naziv  | ocjenjivanje jela i količine jela "FOI StudentFeed"
 -|-
@@ -61,7 +61,7 @@ Alternativni proces | Sustav javlja korisniku kako ne postoje obroci koji su kon
 
 
 
-## **2.3. Specifikacija slučaja korištenja UC2. (naziv UC2)**
+## **2.3. Specifikacija slučaja korištenja UC2.
 
 
 
