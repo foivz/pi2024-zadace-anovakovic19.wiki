@@ -120,6 +120,8 @@ Korisnik unosi korisničko ime i Zaporku pa pritišće gumb Prijava. Nakon provj
 Dijagram sadrži pet klasa. Klasa podnositelj ima 2 atributa to su ime i prezime koji su nužni uvjeti za bazu podataka sustava. KLasa korisnik je klasa kojom vršimo provjeru u sustav radi ispravnosti podataka jer ima 2 atributa korisničko ime i zaporka kojima osim što moraju biti ispravi moramo vršiti provjeru postojanja podataka u susatvu. Repozitorij korisnika je klasa sa 2 atributa koja su glavna jer su oni dohvačanje korisnika i stvaranj eobjekata kojima provjerava i dopuštamo ulazak u aplikaciju sustava, a prijava je obican gumb kojim završavamo i šaljemo formu.
 ## **2.4. Kompletan dijagram klasa**
 
+![13](https://github.com/foivz/pi2024-zadace-anovakovic19/assets/126497525/c77573ae-ee5e-4d6b-8c56-e38e380f9aef)
+Dijagram sadrži devet klasa.
 
 ## **2.5. Kompletan model podataka (ERA dijagram)**
 
