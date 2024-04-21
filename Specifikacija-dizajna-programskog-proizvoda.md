@@ -26,9 +26,6 @@ Pomoću funkcionalnih zahtjeva kreirali smo dijagram koji izgleda ovako:
 ![1](https://github.com/foivz/pi2024-zadace-anovakovic19/assets/126497525/2b13b93f-a220-47ec-8de9-2a14a878b2fc)
 
 
-
-
-
 ## **2.2. Specifikacija slučaja korištenja UC1. (naziv UC1)**
 
 Naziv  | Prijava u sustav "FOI StudentFeed"
@@ -36,8 +33,7 @@ Naziv  | Prijava u sustav "FOI StudentFeed"
 Kratki opis | Prije početka kreiranja samog upita, student i djelatnik vrše prijavu u sustav kako bi mogli pristupiti sustavu i koristiti sav njegov potencijal. Student prije prijave u sustav treba postojati u studentskom sustavu kako bi uopće imao pravo prijave u sustav. Dok djelatnik mora postojati kao djelatnik s posebnim podatcima za prijavu, kada steknu pravo u sustav mogu se registrirati i zatim prijaviti.
 Sudionici | Student, Djelatnik, SCVZ centar
 Okidač | Korisniku je potreban pristup u sustavu.
-Preduvjet | Student mora biti student kako bi imao pravo na prijavu u sustav
-djelatnik mora biti u radnom odnosu za ulazak u sustav 
+Preduvjet | Student mora biti student kako bi imao pravo na prijavu u sustav <br>djelatnik mora biti u radnom odnosu za ulazak u sustav 
 Stanje sustava nakon uspješnog izvršenja | Korisnik aplikacije ima uvid u sva jela koje menza taj dan priprema(kao i vremenske informacije o dostupnosti tih jela) 
 Iznimke | Registracija svakog studenta je jednaka <br>Svaki djelatnik ima svoje posebne podatke za prijavu u sustav
 Stanje sustava nakon pojave iznimke | Sustav javlja grešku te upozorava korisnika za ispravan unos podataka ili obavezno ispunjavanje polja ovisno o situaciji
