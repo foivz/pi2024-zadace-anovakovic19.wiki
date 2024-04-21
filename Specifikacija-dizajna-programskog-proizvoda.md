@@ -27,7 +27,8 @@ Pomoću funkcionalnih zahtjeva kreirali smo dijagram koji izgleda ovako:
 ![1](https://github.com/foivz/pi2024-zadace-anovakovic19/assets/126497525/51866283-7b55-4c1c-ac33-9036814af7c6)
 
 
-## **2.2. Specifikacija slučaja korištenja UC1.
+## **2.2. Specifikacija slučaja korištenja UC1.**
+![1 1](https://github.com/foivz/pi2024-zadace-anovakovic19/assets/126497525/ec4985c9-769b-4f18-a9f7-ce9ed221c630)
 
 ### 2.2.1. Detaljna specifikacija UC1
 
@@ -61,17 +62,18 @@ Imamo 3. skice, (skica 1 i 2) koje se sastoje od odabira ocjene za okus i ocjena
 ![5](https://github.com/foivz/pi2024-zadace-anovakovic19/assets/126497525/7806d344-c6ba-4495-8239-00082a5eb5d7)
 
 
-
 ### 2.2.4. Dijagram aktivnosti UC1
+
+![6](https://github.com/foivz/pi2024-zadace-anovakovic19/assets/126497525/9b6d4fe2-1a04-44eb-ba4c-ef53eddb2f64)
 
 
 ### 2.2.5. Dijagram klasa UC1
 
+![7](https://github.com/foivz/pi2024-zadace-anovakovic19/assets/126497525/80008d92-aaec-47e4-b9c2-ead8967c8c75)
 
 
-## **2.3. Specifikacija slučaja korištenja UC2.
-
-
+## **2.3. Specifikacija slučaja korištenja UC2.**
+![1 2](https://github.com/foivz/pi2024-zadace-anovakovic19/assets/126497525/92baab88-c6f7-44de-828b-6f1a8cc0c7bd)
 
 ### 2.3.1. Detaljna specifikacija UC2
 
