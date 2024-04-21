@@ -28,6 +28,9 @@ Pomoću funkcionalnih zahtjeva kreirali smo dijagram koji izgleda ovako:
 
 
 ## **2.2. Specifikacija slučaja korištenja UC1.**
+<br>
+Za 1. slučaja korištenja smo uzeli povratni komentari (FZ-4)<br>
+
 ![1 1](https://github.com/foivz/pi2024-zadace-anovakovic19/assets/126497525/ec4985c9-769b-4f18-a9f7-ce9ed221c630)
 
 ### 2.2.1. Detaljna specifikacija UC1
@@ -73,6 +76,9 @@ Imamo 3. skice, (skica 1 i 2) koje se sastoje od odabira ocjene za okus i ocjena
 
 
 ## **2.3. Specifikacija slučaja korištenja UC2.**
+<br>
+Za 2. slučaja korištenja smo uzeli Prijavu u sustav (FZ-1)<br>
+
 ![1 2](https://github.com/foivz/pi2024-zadace-anovakovic19/assets/126497525/92baab88-c6f7-44de-828b-6f1a8cc0c7bd)
 
 ### 2.3.1. Detaljna specifikacija UC2
