@@ -58,6 +58,8 @@ Imamo 3. skice, (skica 1 i 2) koje se sastoje od odabira ocjene za okus i ocjena
 
 ### 2.2.3. Dijagram slijeda UC1
 
+![5](https://github.com/foivz/pi2024-zadace-anovakovic19/assets/126497525/7806d344-c6ba-4495-8239-00082a5eb5d7)
+
 
 
 ### 2.2.4. Dijagram aktivnosti UC1
