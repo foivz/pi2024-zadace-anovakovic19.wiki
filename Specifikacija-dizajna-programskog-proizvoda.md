@@ -83,7 +83,17 @@ Za 2. slučaja korištenja smo uzeli Prijavu u sustav (FZ-1)<br>
 
 ### 2.3.1. Detaljna specifikacija UC2
 
-
+Naziv  | Prijava u sustav "FOI StudentFeed"
+-|-
+Kratki opis | Prije početka ocjejivanja, Student vrši prijavu u sustav kako bi mogao pristupiti sustavu i koristiti sav njegov potencijal. Te nakon kupnje nekoga jela mogu mu dati ocjenu od 1(najmanje) do 5(najviše).
+Sudionici | Student i voditelj menze
+Okidač | Korisniku je potreban pristup u sustavu.
+Preduvjet | Student mora biti student kako bi imao pravo na prijavu u sustav
+Stanje sustava nakon uspješnog izvršenja | Student dobiva mail zahvale za povratnu informaciju
+Iznimke | Ukoliko student nije prijavljen znači da nije konzumirao obrok unutar posljednjih 24 sata
+Stanje sustava nakon pojave iznimke | Studentu ne dobiva prikaz obroka
+Standardni proces | Sustav prikazuje studentu zadnje konzumirane obroke(1). Student ima mogućnost odabira obrok iz dobivenog popisa koji je sustav ispisao(2). sustav generira formu povratnih informacija za odabrano jelo(3). Ako je student voljan ima mogućnost unosa ocjene za kvalitetu i količinu nekog obroka, te sustav sprema promjene(4). Sustav provjerava ispravnost unosa ocjena(5) Sustav šalje podatke u bazu podataka o ocjenama(6). Baza podataka sprema podatke na za to predviđeno mjesto(7) Sustav na mail šalje student poruku zahvale za ocjenjivanje jela(8)
+Alternativni proces | Sustav javlja korisniku kako ne postoje obroci koji su konzumirani unutar posljenjih 24 sata (1)<br>(2-5) Kao i u standardnom procesu <br>Sustav izbacuje grešku oko ocjenjivanja ukoliko nije dobro upisana (6) <br>(7) i (8) Kao i u standardnom procesu
 
 ### 2.3.2. Skice ekrana uključenih u UC2
 
