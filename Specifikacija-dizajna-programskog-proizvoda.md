@@ -85,22 +85,27 @@ Za 2. slučaja korištenja smo uzeli Prijavu u sustav (FZ-1)<br>
 
 Naziv  | Prijava u sustav "FOI StudentFeed"
 -|-
-Kratki opis | Prije početka ocjejivanja, Student vrši prijavu u sustav kako bi mogao pristupiti sustavu i koristiti sav njegov potencijal. Te nakon kupnje nekoga jela mogu mu dati ocjenu od 1(najmanje) do 5(najviše).
-Sudionici | Student i voditelj menze
+Kratki opis | Korsnik se prijavljuje u sustav sa svojim podacima (Student se prijavljuje u sustav sa svojim brojem iksice i lozinkom, dok se djelatnik menze prijavljuje sa svojima jedinstvenim podatcima). SCVZ održava sustav te omogućava studentima koji ispunjavaju sve uvjete da imaju pravo pristupa sustavu, dok one studente koji ne ispunjanavu uvijete briše iz sustava i nemaju mogućnost prijave u sustav.
+Sudionici | Student, djelatnik i SCVZ
 Okidač | Korisniku je potreban pristup u sustavu.
-Preduvjet | Student mora biti student kako bi imao pravo na prijavu u sustav
-Stanje sustava nakon uspješnog izvršenja | Student dobiva mail zahvale za povratnu informaciju
-Iznimke | Ukoliko student nije prijavljen znači da nije konzumirao obrok unutar posljednjih 24 sata
-Stanje sustava nakon pojave iznimke | Studentu ne dobiva prikaz obroka
-Standardni proces | Sustav prikazuje studentu zadnje konzumirane obroke(1). Student ima mogućnost odabira obrok iz dobivenog popisa koji je sustav ispisao(2). sustav generira formu povratnih informacija za odabrano jelo(3). Ako je student voljan ima mogućnost unosa ocjene za kvalitetu i količinu nekog obroka, te sustav sprema promjene(4). Sustav provjerava ispravnost unosa ocjena(5) Sustav šalje podatke u bazu podataka o ocjenama(6). Baza podataka sprema podatke na za to predviđeno mjesto(7) Sustav na mail šalje student poruku zahvale za ocjenjivanje jela(8)
-Alternativni proces | Sustav javlja korisniku kako ne postoje obroci koji su konzumirani unutar posljenjih 24 sata (1)<br>(2-5) Kao i u standardnom procesu <br>Sustav izbacuje grešku oko ocjenjivanja ukoliko nije dobro upisana (6) <br>(7) i (8) Kao i u standardnom procesu
+Preduvjet | Student mora biti student kako bi imao pravo na prijavu u sustav<br>Djelatnik mora imati radni odnos kako bi dobio jedinstvene podatke za pristup sustavu
+Stanje sustava nakon uspješnog izvršenja | Student ili djelatnik ima umogućnost pristupiti u sustav te sam ulazak u aplikaciju
+Iznimke | Studenta s potrebnim podacima za registraciju nema jer svi moraju biti u sustavu za pristup aplikaciji <br>Svaki djelatnik ima jedinstvene podatke za prijavu ali također mora biti u susatvu za pristup aplikaciji.
+Stanje sustava nakon pojave iznimke | Korisniku se prikazuje poruka s pogreškom jer ne spada u dozvoljene korisnike te nema pristup aplikaciji
+Standardni proces | korisnik unosi podatke za prijavu(1). Korisnik samom prijavom želi pristup aplikaciji(2). Sustav prima podatke potrebne za prijavu(3). Sustav vrši provjeru ispravnosti unesenih podataka za prijavu(4). Ukoliko je korisnik neuspješno izvršio prijavu dobiva povratnu poruku o ponovnom unosu podataka (5). Nakon ispravnog unosa sustav obajveštava korisnika o uspiješnoj prijavi i omogućuje mu ulaz u sustav (6)
+Alternativni proces | korisnik unosi podatke za prijavu(1)<br>Kao i u standardnom procesu (2-5) <br>Sustav izbacuje grešku ukoliko je pogrešna prijava (5) <br>Kao i u standardnom procesu (6) 
+Poruke koje aplikacija izbacuje | "Pogrešan unos podataka pokušajte ponovo"
 
 ### 2.3.2. Skice ekrana uključenih u UC2
 
+![9](https://github.com/foivz/pi2024-zadace-anovakovic19/assets/126497525/adc4c235-af39-407f-a6ad-c111c7993399)
+
+![8](https://github.com/foivz/pi2024-zadace-anovakovic19/assets/126497525/cccec913-7263-4375-9385-1dcb58902164)
 
 
 ### 2.3.3. Dijagram slijeda UC2
 
+![10](https://github.com/foivz/pi2024-zadace-anovakovic19/assets/126497525/774f3cb6-222c-4ebd-bccb-109804ba4a98)
 
 
 ### 2.3.4. Dijagram aktivnosti UC2
