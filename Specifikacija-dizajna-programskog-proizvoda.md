@@ -23,24 +23,25 @@ Dijagram slučajeva korištenja opisuje sve funkcionalne zahtjeve navedene u spe
 
 Pomoću funkcionalnih zahtjeva kreirali smo dijagram koji izgleda ovako:
 
-![1](https://github.com/foivz/pi2024-zadace-anovakovic19/assets/126497525/2b13b93f-a220-47ec-8de9-2a14a878b2fc)
+![1](https://github.com/foivz/pi2024-zadace-anovakovic19/assets/126497525/51866283-7b55-4c1c-ac33-9036814af7c6)
 
 
 ## **2.2. Specifikacija slučaja korištenja UC1. (naziv UC1)**
 
-Naziv  | Prijava u sustav "FOI StudentFeed"
+Naziv  | ocjenjivanje jela i količine jela "FOI StudentFeed"
 -|-
-Kratki opis | Prije početka kreiranja samog upita, student i djelatnik vrše prijavu u sustav kako bi mogli pristupiti sustavu i koristiti sav njegov potencijal. Student prije prijave u sustav treba postojati u studentskom sustavu kako bi uopće imao pravo prijave u sustav. Dok djelatnik mora postojati kao djelatnik s posebnim podatcima za prijavu, kada steknu pravo u sustav mogu se registrirati i zatim prijaviti.
-Sudionici | Student, Djelatnik, SCVZ centar
+Kratki opis | Prije početka ocjejivanja, Student vrši prijavu u sustav kako bi mogao pristupiti sustavu i koristiti sav njegov potencijal. Te nakon kupnje nekoga jela mogu mu dati ocjenu od 1(najmanje) do 5(najviše).
+Sudionici | Student i voditelj menze
 Okidač | Korisniku je potreban pristup u sustavu.
-Preduvjet | Student mora biti student kako bi imao pravo na prijavu u sustav <br>djelatnik mora biti u radnom odnosu za ulazak u sustav 
-Stanje sustava nakon uspješnog izvršenja | Korisnik aplikacije ima uvid u sva jela koje menza taj dan priprema(kao i vremenske informacije o dostupnosti tih jela) 
-Iznimke | Registracija svakog studenta je jednaka <br>Svaki djelatnik ima svoje posebne podatke za prijavu u sustav
-Stanje sustava nakon pojave iznimke | Sustav javlja grešku te upozorava korisnika za ispravan unos podataka ili obavezno ispunjavanje polja ovisno o situaciji
-Standardni proces | Korisnik unosi potrebne podatke za registraciju(1). Samim unosom podataka korisnik želi pristup sustavu (2). sustav dobiva podatke za registraciju(3). Sustav vrši provjeru unesenih podataka podataka u sustav(4). Nakon obrade podataka sustav obavijesti korisnika o neuspješnoj ili uspješnoj registraciji u sustav(5). Ako je uspješna prijava korisnik vrši prijavu u sustav unosnom korisničkog imena i lozinke(6). Ako je neuspješna prijava korisnik dobiva povratnu poruku o grešci te ga traži ponovan unos podataka(7). Sustav obavještava korisnika o uspješnoj prijavi i omogućuje ulaz u sustav (8)
-Alternativni proces |  (2-5) procesi su nužni, ali mogu se preskočiti ako je student već registrirani korisnik sustava.  (1. i 8. procesi) korisniku omogućuju direktan ulaz u sustav.
+Preduvjet | Student mora biti student kako bi imao pravo na prijavu u sustav
+Stanje sustava nakon uspješnog izvršenja | Student dobiva mail zahvale za povratnu informaciju
+Iznimke | Ukoliko student nije prijavljen znači da nije konzumirao obrok unutar posljednjih 24 sata
+Stanje sustava nakon pojave iznimke | Studentu ne dobiva prikaz obroka
+Standardni proces | Sustav prikazuje studentu zadnje konzumirane obroke(1). Student ima mogućnost odabira obrok iz dobivenog popisa koji je sustav ispisao(2). sustav generira formu povratnih informacija za odabrano jelo(3). Ako je student voljan ima mogućnost unosa ocjene za kvalitetu i količinu nekog obroka, te sustav sprema promjene(4). Sustav provjerava ispravnost unosa ocjena(5) Sustav šalje podatke u bazu podataka o ocjenama(6). Baza podataka sprema podatke na za to predviđeno mjesto(7) Sustav na mail šalje student poruku zahvale za ocjenjivanje jela(8)
+Alternativni proces | Sustav javlja korisniku kako ne postoje obroci koji su konzumirani unutar posljenjih 24 sata (1)<br>(2-5) Kao i u standardnom procesu <br>Sustav izbacuje grešku oko ocjenjivanja ukoliko nije dobro upisana (6) <br>(7) i (8) Kao i u standardnom procesu
 
 ### 2.2.1. Detaljna specifikacija UC1
+
 
 
 
